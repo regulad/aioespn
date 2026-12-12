@@ -115,6 +115,11 @@ poetry run mypy src tests
 poetry run pre-commit run --all-files
 ```
 
+## LLM usage
+
+<!--AI_USAGE_DISCLOSED-->
+Anthropic's Claude Code using the model Claude Opus 5.5 was used to accelerate the iteration of this project.
+
 ## License
 
 AGPL-3.0. The data belongs to ESPN and the leagues it reports on.
